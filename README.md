@@ -29,8 +29,9 @@ closed.
     pip install ufbt
     ufbt launch
 
-Tested on **Momentum 012** (API 87). A plain `ufbt` uses the newest official SDK, which Momentum
-012 reports as too new. To build for it, pick the matching SDK first:
+Tested on **official firmware 1.5.1** (API 88) and **Momentum 012** (API 87). A plain `ufbt`
+builds for official firmware. Momentum 012 reports that build as too new, so for Momentum pick the
+matching SDK first:
 
     ufbt update --hw-target f7 --url https://update.flipperzero.one/builds/firmware/1.4.3/flipper-z-f7-sdk-1.4.3.zip
 
