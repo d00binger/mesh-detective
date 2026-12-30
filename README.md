@@ -10,9 +10,9 @@ Taken on a Flipper Zero with made-up demo data.
 
 | Start-up | Packets | Nodes |
 |---|---|---|
-| ![Start-up logo](screenshots/splash.png) | ![Packets screen](screenshots/packets.png) | ![Nodes screen](screenshots/nodes.png) |
+| ![Start-up logo](screenshots/ss5.png) | ![Packets screen](screenshots/ss0.png) | ![Nodes screen](screenshots/ss1.png) |
 | **Chat** | **Channels** | **Radio** |
-| ![Chat screen](screenshots/chat.png) | ![Channels screen](screenshots/channels.png) | ![Radio screen](screenshots/radio.png) |
+| ![Chat screen](screenshots/ss2.png) | ![Channels screen](screenshots/ss3.png) | ![Radio screen](screenshots/ss4.png) |
 
 ## Features
 - Live list of received packets with type, hop count and signal strength

@@ -4,6 +4,8 @@ App(
     apptype=FlipperAppType.EXTERNAL,
     entry_point="meshdetective_app",
     fap_version="0.7",
+    fap_author="d00binger",
+    fap_description="Receive-only MeshCore monitor for a bare Flipper Zero",
     requires=["gui", "storage"],
     stack_size=6 * 1024,
     fap_icon="icon.png",
