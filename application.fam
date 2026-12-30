@@ -1,0 +1,12 @@
+App(
+    appid="meshdetective",
+    name="Mesh Detective",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="meshdetective_app",
+    fap_version="0.7",
+    requires=["gui", "storage"],
+    stack_size=6 * 1024,
+    fap_icon="icon.png",
+    fap_category="Sub-GHz",
+    sources=["*.c", "!test_*.c"],
+)

@@ -1,0 +1,14 @@
+dist/
+.ufbt/
+.vscode/
+.clang-format
+.clangd
+.editorconfig
+compile_commands.json
+
+# host test programs built as the README describes
+/decode_sub
+/t
+/tc
+/tm
+/ts
