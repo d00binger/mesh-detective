@@ -72,6 +72,16 @@ follow the laws where you live.
 - SF7 is only counted, not decoded.
 - One packet at a time, and a strong signal is needed.
 
+## Roadmap
+Ideas for later versions, in no fixed order and with no dates.
+
+- **SF7 decoding.** SF7 packets are only counted today. Decoding them would open up 11 more
+  presets, among them those for the USA, Canada, the Netherlands and Hungary. How well SF7 can
+  be received this way is not known yet.
+- **Preset switching** on the Radio screen. Besides the current 869.618 MHz, today's decoder can
+  already handle the SF8, 62.5 kHz presets on 433.650, 920.250 and 923.125 MHz.
+- **LED signals.** What the LED should show is still open.
+
 ## Development
 The decoding code is plain C and can be tested on a computer:
 
